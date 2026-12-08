@@ -20,5 +20,6 @@ Python, NumPy, pandas, scikit-learn, PyTorch · OpenAI API, RAG, AI agents, LLM 
 - [youtube-shorts-whisper-captions](https://github.com/tahaabdelkrimdouik/youtube-shorts-whisper-captions): YouTube to Shorts pipeline with Whisper word-level captions, exposed as MCP tools for AI agents
 - [exam-score-prediction](https://github.com/tahaabdelkrimdouik/exam-score-prediction): Kaggle exam-score regression, from linear baseline to a stacked gradient-boosting ensemble
 - [wine-quality-pca-clustering](https://github.com/tahaabdelkrimdouik/wine-quality-pca-clustering): PCA and spectral clustering on the Wine Quality dataset
+- [dfo-mammography-netlogo](https://github.com/tahaabdelkrimdouik/dfo-mammography-netlogo): Dispersive Flies Optimisation in NetLogo, a swarm of up to 100,000 agents that finds bright regions in mammograms
 
 French C1 · English C1 · [LinkedIn](https://www.linkedin.com/in/taha-abdelkrim-douik-2b782b156)
