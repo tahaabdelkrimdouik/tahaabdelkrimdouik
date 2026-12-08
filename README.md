@@ -22,4 +22,4 @@ Python, NumPy, pandas, scikit-learn, PyTorch · OpenAI API, RAG, AI agents, LLM 
 - [wine-quality-pca-clustering](https://github.com/tahaabdelkrimdouik/wine-quality-pca-clustering): PCA and spectral clustering on the Wine Quality dataset
 - [dfo-mammography-netlogo](https://github.com/tahaabdelkrimdouik/dfo-mammography-netlogo): Dispersive Flies Optimisation in NetLogo, a swarm of up to 100,000 agents that finds bright regions in mammograms
 
-French C1 · English C1 · [LinkedIn](https://www.linkedin.com/in/taha-abdelkrim-douik-2b782b156)
+French C1 · English C1 · [Portfolio](https://kdouik.me) · [LinkedIn](https://www.linkedin.com/in/taha-abdelkrim-douik-2b782b156)
