@@ -15,10 +15,10 @@ Python, NumPy, pandas, scikit-learn, PyTorch · OpenAI API, RAG, AI agents, LLM 
 
 **Repos to start with**
 
-- [LAS-TER-project](https://github.com/tahaabdelkrimdouik/LAS-TER-project): learning-augmented speed scaling for energy-efficient scheduling, with a dynamic trust filter for predictions (M1 research)
+- [learning-augmented-energy-scheduling](https://github.com/tahaabdelkrimdouik/learning-augmented-energy-scheduling): learning-augmented speed scaling for energy-efficient scheduling, with a dynamic trust filter for predictions (M1 research)
 - [insta-insights-dashboard](https://github.com/tahaabdelkrimdouik/insta-insights-dashboard): InnovHack Paris 3rd place, audience dashboard with an LLM assistant for content creators
-- [capcutedit](https://github.com/tahaabdelkrimdouik/capcutedit): YouTube to Shorts pipeline with Whisper word-level captions, exposed as MCP tools for AI agents
-- [Apprentissage-auto](https://github.com/tahaabdelkrimdouik/Apprentissage-auto): Kaggle exam-score regression, from linear baseline to a stacked gradient-boosting ensemble
-- [wine-quality-pca-acc](https://github.com/tahaabdelkrimdouik/wine-quality-pca-acc): PCA and spectral clustering on the Wine Quality dataset
+- [youtube-shorts-whisper-captions](https://github.com/tahaabdelkrimdouik/youtube-shorts-whisper-captions): YouTube to Shorts pipeline with Whisper word-level captions, exposed as MCP tools for AI agents
+- [exam-score-prediction](https://github.com/tahaabdelkrimdouik/exam-score-prediction): Kaggle exam-score regression, from linear baseline to a stacked gradient-boosting ensemble
+- [wine-quality-pca-clustering](https://github.com/tahaabdelkrimdouik/wine-quality-pca-clustering): PCA and spectral clustering on the Wine Quality dataset
 
 French C1 · English C1 · [LinkedIn](https://www.linkedin.com/in/taha-abdelkrim-douik-2b782b156)
