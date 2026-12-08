@@ -16,6 +16,7 @@ Python, NumPy, pandas, scikit-learn, PyTorch · OpenAI API, RAG, AI agents, LLM 
 **Repos to start with**
 
 - [LAS-TER-project](https://github.com/tahaabdelkrimdouik/LAS-TER-project): learning-augmented speed scaling for energy-efficient scheduling, with a dynamic trust filter for predictions (M1 research)
+- [insta-insights-dashboard](https://github.com/tahaabdelkrimdouik/insta-insights-dashboard): InnovHack Paris 3rd place, audience dashboard with an LLM assistant for content creators
 - [capcutedit](https://github.com/tahaabdelkrimdouik/capcutedit): YouTube to Shorts pipeline with Whisper word-level captions, exposed as MCP tools for AI agents
 - [Apprentissage-auto](https://github.com/tahaabdelkrimdouik/Apprentissage-auto): Kaggle exam-score regression, from linear baseline to a stacked gradient-boosting ensemble
 - [wine-quality-pca-acc](https://github.com/tahaabdelkrimdouik/wine-quality-pca-acc): PCA and spectral clustering on the Wine Quality dataset
